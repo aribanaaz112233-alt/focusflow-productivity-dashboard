@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusFlow | Student Productivity</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <h2>⚡ FocusFlow</h2>
+    <p class="side-subtitle">STUDENT WORKSPACE</p>
+
+    <nav>
+      <a href="#dashboard">🏠 Dashboard</a>
+      <a href="#tasks">📝 My Tasks</a>
+      <a href="#timer">⏱ Focus Timer</a>
+      <a href="#analytics">📊 Analytics</a>
+    </nav>
+
+    <button id="themeToggle" class="theme-btn">🌙 Dark Mode</button>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar" id="dashboard">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+        <h1>Welcome to FocusFlow 👋</h1>
+        <p id="todayDate"></p>
+      </div>
+      <div class="profile">🎓</div>
+    </header>
+
+    <section class="welcome-card">
+      <div>
+        <p class="eyebrow">STAY FOCUSED. KEEP GROWING.</p>
+        <h2>Small steps. Big achievements.</h2>
+        <p>Plan your day, complete your tasks and improve every day.</p>
+      </div>
+      <div class="welcome-icon">🚀</div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span>📋 Total Tasks</span>
+        <h2 id="totalTasks">0</h2>
+      </div>
+      <div class="stat-card">
+        <span>✅ Completed</span>
+        <h2 id="completedTasks">0</h2>
+      </div>
+      <div class="stat-card">
+        <span>⏳ Pending</span>
+        <h2 id="pendingTasks">0</h2>
+      </div>
+      <div class="stat-card">
+        <span>📈 Progress</span>
+        <h2 id="progressPercent">0%</h2>
+      </div>
+    </section>
+
+    <section class="panel" id="tasks">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ORGANIZE YOUR DAY</p>
+          <h2>My Tasks</h2>
+        </div>
+      </div>
+
+      <form id="taskForm">
+        <input type="text" id="taskInput"
+          placeholder="Enter your task..." required>
+
+        <select id="priorityInput">
+          <option value="High">High Priority</option>
+          <option value="Medium" selected>Medium Priority</option>
+          <option value="Low">Low Priority</option>
+        </select>
+
+        <input type="date" id="deadlineInput">
+
+        <button type="submit" class="primary-btn">+ Add Task</button>
+      </form>
+
+      <div class="task-controls">
+        <input type="search" id="searchInput"
+          placeholder="🔍 Search tasks...">
+
+        <select id="filterInput">
+          <option value="All">All Tasks</option>
+          <option value="Pending">Pending</option>
+          <option value="Completed">Completed</option>
+        </select>
+      </div>
+
+      <div id="taskList" class="task-list"></div>
+      <p id="emptyMessage" class="empty-message">No tasks found. Add your first task!</p>
+    </section>
+
+    <section class="panel" id="timer">
+      <p class="eyebrow">DEEP WORK SESSION</p>
+      <h2>Pomodoro Focus Timer</h2>
+      <p class="muted">Focus for 25 minutes, then take a short break.</p>
+
+      <div class="timer-circle">
+        <span id="timerDisplay">25:00</span>
+      </div>
+
+      <div class="timer-buttons">
+        <button id="startTimer" class="primary-btn">▶ Start</button>
+        <button id="pauseTimer" class="secondary-btn">⏸ Pause</button>
+        <button id="resetTimer" class="secondary-btn">↻ Reset</button>
+      </div>
+      <p id="timerStatus" class="muted">Ready for a productive session?</p>
+    </section>
+
+    <section class="panel" id="analytics">
+      <p class="eyebrow">TRACK YOUR PROGRESS</p>
+      <h2>Study Analytics 📊</h2>
+      <p class="muted">Your task completion activity over the last 7 days.</p>
+
+      <div class="analytics-grid">
+        <div class="analytics-card">
+          <span>Completed Tasks</span>
+          <h2 id="analyticsCompleted">0</h2>
+        </div>
+        <div class="analytics-card">
+          <span>Completion Rate</span>
+          <h2 id="analyticsRate">0%</h2>
+        </div>
+        <div class="analytics-card">
+          <span>Most Productive Day</span>
+          <h2 id="productiveDay">--</h2>
+        </div>
+      </div>
+
+      <div class="chart-container">
+        <canvas id="weeklyChart"></canvas>
+      </div>
+    </section>
+
+    <footer>
+      <p>Made with ❤️ | FocusFlow Student Productivity Platform</p>
+    </footer>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
