@@ -5,7 +5,9 @@ A modern and responsive student productivity dashboard designed to help students
 ## 🌐 Live Demo
 
 [Open FocusFlow](https://aribanaa112233-alt.github.io/focusflow-productivity-dashboard/)
+## 📸 Project Preview
 
+![FocusFlow Dashboard](focusflow-dashboard.png)
 ## ✨ Features
 
 - 📋 Add, complete, undo and delete tasks
