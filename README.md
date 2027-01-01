@@ -2,9 +2,9 @@
 
 A modern and responsive student productivity dashboard designed to help students organize tasks, manage time, and track their progress.
 
-## 🌐 Live Demo
+## 🚀 Live Demo
 
-[Open FocusFlow](https://aribanaa112233-alt.github.io/focusflow-productivity-dashboard/)
+[Click here to view FocusFlow](https://aribanaaz112233-alt.github.io/focusflow-productivity-dashboard/)
 ## 📸 Project Preview
 
 ![FocusFlow Dashboard](focusflow-dashboard.png)
